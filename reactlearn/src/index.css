@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   
 }
 
@@ -12,12 +12,13 @@ html,body{
 }
 
 .parent{
-  height: 100vh;
+  min-height: 100vh;
   width: 100%;
   background-color: #111;
   padding: 20px;
   display: flex;
   gap: 30px;
+  flex-wrap: wrap;
 }
 
 .card{
@@ -71,6 +72,7 @@ html,body{
 .center h3 span{
   font-size: 9px;
   color: #8b8b8b;
+  
 }
 .center h2{
   font-size: 20px;
